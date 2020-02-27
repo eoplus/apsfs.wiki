@@ -4,7 +4,7 @@ Most of the AC codes available compensate for the direct signal and for the indi
 
 <img src="images/adjacency_scheme.png">
 
-This component is called adjacency effect or atmospheric blurring, causing loss of contrast on the image from the contamination ("spill over") of the signal from a given surface area with the signal of a nearby surface area.
+This component is called adjacency effect or atmospheric blurring, causing loss of contrast on the image from the contamination of the signal from a given surface area with a fraction of the signal of a nearby surface area ("spill over").
  
 ### Definition of a Point Spread Function
 
