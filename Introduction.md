@@ -2,8 +2,10 @@ A sensor measuring the upward radiance at any given height above the surface is 
 
 Most of the AC codes available compensate for the direct signal and for the indirect signal of attenuation, but do not compensate for the directionality effect of atmospheric scattering. The scheme below illustrate the problem:
 
+<img src="images/adjacency_scheme.png">
 
-
-is both to attenuate the radiance propagation due to absorption and scattering out of its direction of propagation and to 
+This component is called adjacency effect or atmospheric blurring, causing loss of contrast on the image from the contamination ("spill over") of the signal from a given surface area with the signal of a nearby surface area.
+ 
+### Definition of a Point Spread Function
 
 The Point Spread Function (PSF) is a convolution filter that describes the loss of contrast on an imaging system. The Wikipedia entry on the [PSF](https://en.wikipedia.org/wiki/Point_spread_function) is 
