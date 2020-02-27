@@ -4,6 +4,8 @@
 
 The backward Monte Carlo code can accumulate photons that reach the surface in three different geometries that will be appropriate for different conditions being simulated and different intended uses of those simulations.
 
+Regardless of the accumulator, all simulations also return the direct transmission (photons that were not scattered between the surface and the sensor). Even when a finite FOV is simulated, if a photon reach the inner circle in the annular geometry or the center cell of a grid geometry it is still considered diffusely transmitted if it was scattered at least once. The default is to simulate with an infinitesimal FOV (point sensor) such that direct transmission occurs only at {0,0} and in absence of scattering events.
+
 ### Annular geometry
 
 For symmetric problems (e.g., nadir view over a flat Lambertian surface) the contribution of an area element to the diffusely transmitted photons reaching the sensor within the solid angle viewing the target surface depends only on its radial distance to the center of that surface. The result of the simulation is the contribution of each annulus (area integral) to the diffusely transmitted photons reaching the sensor:
