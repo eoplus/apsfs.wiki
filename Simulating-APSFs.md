@@ -1,3 +1,5 @@
+ADD HERE: theory on the MC integration and environmental signal as in Tanre et al. 1981
+
 To simulate an APSF the primary step is to define the atmospheric properties. The following information are required:
 
 * Aerosol properties:
