@@ -4,7 +4,7 @@ Most of the AC codes available compensate for the direct signal and for the indi
 
 <img src="images/adjacency_scheme.png">
 
-This component is called adjacency effect or atmospheric blurring, causing loss of contrast on the image from the contamination of the signal from a given surface area with a fraction of the signal of a nearby surface area ("spill over").
+The signal measured when pointing at the target (red line) is contaminated by radiance from surrounding surface area elements that were scattered by the atmosphere into the Field of View (FOV) of the sensor. This component is called "adjacency effect" or "atmospheric blurring", causing loss of contrast. For remote sensing of land surfaces the loss of contrast will deteriorate spectral classifications and visual identification and can be of relevance specially under more turbid atmospheres. For remote sensing over water, however, the problem can be severe since water typically has much lower reflectance than land, specially for wavelengths larger than 700 nm. 
  
 ### Definition of a Point Spread Function
 
