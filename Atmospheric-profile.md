@@ -12,3 +12,5 @@ The function `mc_psf` requires an atmospheric profile as a data frame with the f
 </table>
 
 The number of rows depends on the distance between the sensor and the surface and on the vertical resolution, but noting that the last row only has values of the km and tau (end break points), with the other columns as `NA` since the break points are `length(nlayers) + 1`. This data frame can be created by the user or with the help of the function `get_opt_atm_prfl`.
+
+<img src="images/workflow_atm_prfl.png">
