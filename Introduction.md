@@ -9,3 +9,5 @@ The signal measured when pointing at the target (red line) is contaminated by ra
 ### Definition of a Point Spread Function
 
 The Point Spread Function (PSF) is a convolution filter that describes the loss of contrast on an imaging system. The Wikipedia entry on the [PSF](https://en.wikipedia.org/wiki/Point_spread_function) is 
+
+**Next**: [Simulating APSFs](https://github.com/AlexCast/apsfs/wiki/Simulating-APSFs)
