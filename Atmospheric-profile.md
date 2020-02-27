@@ -1,4 +1,4 @@
-The simplification used in this MC code is common on radiative transfer codes to deal with a horizonthally homogeneous but vertically stratified medium: the continuous atmosphere profile is treated as discrete intervals with constant profile inside each interval.
+The simplification used in this MC code is common on radiative transfer codes to deal with a horizontally homogeneous but vertically stratified medium: the continuous atmosphere profile is treated as discrete intervals with constant properties inside each interval. The constant prooerties are taken as the average properties inside the interval of the atmosphere layer.
 
 The function `mc_psf` requires an atmospheric profile as a data frame with the following columns:
 
@@ -10,3 +10,4 @@ The function `mc_psf` requires an atmospheric profile as a data frame with the f
   <tr><td>b_aer</td><td>Average aerosol scattering coefficient of the layer (Unitless)</td></tr>
   <tr><td>c_tot</td><td>Average total attenuation coefficient of the layer (Unitless)</td></tr>
 </table>
+
