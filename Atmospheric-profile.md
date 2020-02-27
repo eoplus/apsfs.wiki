@@ -1,4 +1,4 @@
-The simplification used in this MC code is common on radiative transfer codes to deal with a horizontally homogeneous but vertically stratified medium: the continuous atmosphere profile is treated as discrete intervals with constant properties inside each interval. The constant prooerties are taken as the average properties inside the interval of the atmosphere layer.
+The simplification used in this MC code is common on radiative transfer codes to deal with a horizontally homogeneous but vertically stratified medium: the continuous atmosphere profile is treated as discrete intervals with constant properties inside each interval. The constant properties are taken as the average properties inside the interval of the atmosphere layer.
 
 The function `mc_psf` requires an atmospheric profile as a data frame with the following columns:
 
@@ -11,3 +11,4 @@ The function `mc_psf` requires an atmospheric profile as a data frame with the f
   <tr><td>c_tot</td><td>Average total attenuation coefficient of the layer (Unitless)</td></tr>
 </table>
 
+The number of rows depends on the distance between the sensor and the surface and on the vertical resolution, but noting that the last row only has values of the km and tau (end break points), with the other columns as `NA` since the break points are `length(nlayers) + 1`. This data frame can be created by the user or with the help of the function `get_opt_atm_prfl`.
