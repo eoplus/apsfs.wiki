@@ -8,9 +8,15 @@ The signal measured when pointing at the target (red line) is contaminated by ra
  
 ### Definition of a Point Spread Function
 
-The formal definition of the Point Spread Function is an imaging sensor's response to a point source. It represents the combined effect of the optical elements of the assembly and is normally evaluated during sensor calibration. However, how does that definition relates to the problem of adjacency effects? The image below illustrates the symmetry of the problem. On the first image we have a scheme of the classical definition where the scattering medium are the sensor optical elements between the point source and the detector array. The PSF is an array of weights describing the response of the detector elements to a unity point illumination. On the second image we have the scheme of the adjacency problem, where the scattering medium is the atmosphere between the surface and the detector. The PSF is an array of weights describing how much signal is received from each area element.
+The formal definition of the Point Spread Function is an imaging sensor's response to a point source. For example, even when imaging an object in vacuum, the optical elements of the sensor assembly will cause some change in direction producing blur on an imaging system. This effect is normally evaluated during sensor calibration and we need not to further dwell on it. The same principle however is true if we substitute the optical elements for the the atmosphere as the scattering medium, where the point source is a area element at the surface. The PSF is an array of weights describing the response of the detector elements to an area element source. This condition is illustrated in the left most figure of the pannel below. 
 
 <img src="images/psf_scheme.png">
+
+But the surface is formed by an infinite number of area elements, each one reflecting photons and, if the atmosphere is constant over those area elements, their reflected photons will be spread by the atmosphere with the same distribution function. So we can change the perspective to look a single detector element receiving photons from all area elements. The PSF now is an array of weights describing how much signal is received from each area element. This is illustrated on the center figure and simplified on the right most figure.
+
+However, how does that definition relates to the problem of adjacency effects? The image below illustrates the symmetry of the problem. On the first image we have a scheme of the classical definition where the scattering medium are the sensor optical elements between the point source and the detector array. The PSF is an array of weights describing the response of the detector elements to a unity point illumination. On the second image we have the scheme of the adjacency problem, where the scattering medium is the atmosphere between the surface and the detector. The PSF is an array of weights describing how much signal is received from each area element.
+
+
 
 However, we use the PSF from an alternative perspective
 
