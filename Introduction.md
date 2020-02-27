@@ -16,9 +16,9 @@ But the surface is formed by an infinite number of area elements, each one refle
 
 The scheme of the right most figure illustrate how this code simulates the Atmospheric Point Spread Function with Backward Monte Carlo, by using another symmetry: the photon paths from surface to sensor have the same probability as the reversed paths from sensor to surface.
 
-In practice the PSF is a convolution filter. The image acquired by the sensor is a convolution of the real objects with the APSF and therefore if the convolution filter is known, it is possible to attempt a deconvolution, to remove the adjacency effect. 
+In practice the PSF is a convolution filter. The image acquired by the sensor is a convolution of the real objects with the APSF and therefore if the convolution filter is known, it is possible to attempt a deconvolution, to remove the adjacency effect. The tools provided on this package allow to simulate / reconstruct the APSF for a given atmospheric condition, observation geometry and sensor spatial resolution.
 
-The Wikipedia entry on the [PSF](https://en.wikipedia.org/wiki/Point_spread_function) has many interesting information and examples.
+The Wikipedia entry on the [PSF](https://en.wikipedia.org/wiki/Point_spread_function) is a good source of information and has interesting examples.
 
 
 **Next**: [Simulating APSFs](https://github.com/AlexCast/apsfs/wiki/Simulating-APSFs)
