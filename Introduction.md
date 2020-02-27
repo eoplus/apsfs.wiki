@@ -12,9 +12,13 @@ The formal definition of the Point Spread Function is an imaging sensor's respon
 
 <img src="images/psf_scheme.png">
 
-But the surface is formed by an infinite number of area elements, each one reflecting photons and, if the atmosphere is constant over those area elements, their reflected photons will be spread by the atmosphere with the same distribution function. So we can change the perspective to look a single detector element receiving photons from all area elements. The PSF now is an array of weights describing how much signal is received from each area element. This is illustrated on the center figure and simplified on the right most figure. Ths important conclusion is that by symmetry, those arrays are equal and the PSF the same, regardless of the perspective.
+But the surface is formed by an infinite number of area elements, each one reflecting photons and, if the atmosphere is constant over those area elements, their reflected photons will be spread by the atmosphere with the same distribution function. So we can change the perspective to look a single detector element receiving photons from all area elements. The PSF now is an array of weights describing how much signal is received from each area element. This is illustrated on the center figure and simplified on the right most figure. Ths important conclusion is that by symmetry, the PSF is the same, either from the perspective of the area element of from the detector element. 
 
-It practice is a convolution filter. The Wikipedia entry on the [PSF](https://en.wikipedia.org/wiki/Point_spread_function) has many interesting information and examples.
+The scheme of the right most figure illustrate how this code simulates the Atmospheric Point Spread Function with Backward Monte Carlo, by using another symmetry: the photon paths from surface to sensor have the same probability as the reversed paths from sensor to surface.
+
+In practice the PSF is a convolution filter. The image acquired by the sensor is a convolution of the real objects with the APSF and therefore if the convolution filter is known, it is possible to attempt a deconvolution, to remove the adjacency effect. 
+
+The Wikipedia entry on the [PSF](https://en.wikipedia.org/wiki/Point_spread_function) has many interesting information and examples.
 
 
 **Next**: [Simulating APSFs](https://github.com/AlexCast/apsfs/wiki/Simulating-APSFs)
