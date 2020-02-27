@@ -29,7 +29,7 @@ When the conditions of the simulation are not symmetrical, but include a directi
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=g_{i,j}&space;=&space;\overline{f(r,&space;\theta)r}\Delta&space;r&space;\Delta&space;\theta," target="_blank"><img src="https://latex.codecogs.com/gif.latex?g_{i,j}&space;=&space;\overline{f(r,&space;\theta)r}\Delta&space;r&space;\Delta&space;\theta," title="g_{i,j} = \overline{f(r, \theta)r}\Delta r \Delta \theta," /></a>
 
-where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g_{i,j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;g_{i,j}" title="g_{i,j}" /></a> is the contribution of sector <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;j" title="j" /></a> of annulus <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;i" title="i" /></a>, <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\Delta&space;r" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\Delta&space;r" title="\Delta r" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\Delta&space;\theta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\Delta&space;\theta" title="\Delta \theta" /></a> are the requested radial and azimuthal resolution, respectively, and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\overline{f(r,\theta)r}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\overline{f(r,\theta)r}" title="\overline{f(r,\theta)r}" /></a> is the radial weighted average PSF within the annulus sector. The image below illustrate the sectorial accumulator geometry, the simulated sectorial integral PSF and the calculated bidimensional cumulative PSF. The PSF and cumulative PSF are projected in regular grid where the abscissa is the azimuth and the ordinate is the radius. Note that for those plots the PSF was normalized to integrate to unity:
+where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g_{i,j}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;g_{i,j}" title="g_{i,j}" /></a> is the contribution of sector <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;j" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;j" title="j" /></a> of annulus <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;i" title="i" /></a>, <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\Delta&space;r" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\Delta&space;r" title="\Delta r" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\Delta&space;\theta" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\Delta&space;\theta" title="\Delta \theta" /></a> are the requested radial and azimuthal resolutions, respectively, and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\overline{f(r,\theta)r}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\overline{f(r,\theta)r}" title="\overline{f(r,\theta)r}" /></a> is the average radial product with the PSF within the annulus sector. The image below illustrate the sectorial accumulator geometry, the simulated sectorial integral PSF and the calculated bidimensional cumulative PSF. Note that for those plots the PSF was normalized to integrate to unity:
 <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\int_0^{2&space;\pi}\int_0^\infty&space;f(r,\theta)r&space;dr&space;d\theta&space;=&space;\sum_{i&space;=&space;1}^n\sum_{j&space;=&space;1}^m&space;g_{i,j}&space;=&space;1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\int_0^{2&space;\pi}\int_0^\infty&space;f(r,\theta)r&space;dr&space;d\theta&space;=&space;\sum_{i&space;=&space;1}^n\sum_{j&space;=&space;1}^m&space;g_{i,j}&space;=&space;1" title="\int_0^{2 \pi}\int_0^\infty f(r,\theta)r dr d\theta = \sum_{i = 1}^n\sum_{j = 1}^m g_{i,j} = 1" /></a>.
 
 
@@ -37,10 +37,19 @@ where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g_{i,j}"
     <tr>
         <td><img src="images/sectorial_geom.png" width="300"></td>
         <td><img src="images/sectorial_average_psf.png" width="300"></td>
-        <td><img src="images/annular_cumulative_psf.png" width="300"></td>
+        <td><img src="images/sectorial_cumulative_psf.png" width="300"></td>
     </tr>
 </table>
 
+An alternative representation can be made if the sectors are projected such that the abscissa is the azimuth and the ordinate is the radius. This is the actual output format for sectorial geometry and is more convenient, since the bidimensional cumulative in native sectorial geometry is a tangent developable surface.
+
+<table>
+    <tr>
+        <td><img src="images/sectorial_grid_geom.png" width="300"></td>
+        <td><img src="images/sectorial_grid_average_psf.png" width="300"></td>
+        <td><img src="images/sectorial_grid_cumulative_psf.png" width="300"></td>
+    </tr>
+</table>
 
 The break points indicating the limits of each annulus and the mid point of each annulus are also returned, but the break points and mid points of the azimuths are not returned since they are fixed: the sectorial geometry subdivide the annuli in constant spacing of 1&deg;, from 0&deg; to 360&deg;. The other conventions used for this geometry are the same as for the annular geometry.
 
