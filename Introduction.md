@@ -10,7 +10,7 @@ The signal measured when pointing at the target (red line) is contaminated by ra
 
 The formal definition of the Point Spread Function is an imaging sensor's response to a point source. This is normally evaluated during sensor calibration, representing the combined effect of the optical elements of the assembly, and we need not to dwell on this sensor effect. How does that definition relates to the problem of adjacency effects? It can be 
 
-<img src="images/psf_scheme.png" width = "500">
+<img src="images/psf_scheme.png">
 
 However, we use the PSF from an alternative perspective
 
