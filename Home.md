@@ -43,7 +43,7 @@ where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g_{i,j}"
     </tr>
 </table>
 
-An alternative representation can be made if the sectors are projected (disk to plane) such that the abscissa is the azimuth and the ordinate is the radius. This is the actual internal geometry of the accumulator and the output format for sectorial geometry. It is more convenient, since the bidimensional cumulative distribution on the disk is a surface between an helicoid and a tangent developable.
+An alternative representation can be made if the sectors are projected (disk to plane) such that the abscissa is the azimuth and the ordinate is the radius. This is the actual internal geometry of the accumulator and the output format for sectorial geometry. It is more convenient, since the bidimensional cumulative distribution on the disk is a surface between an [helicoid](https://en.wikipedia.org/wiki/Helicoid) and a [tangent developable](https://en.wikipedia.org/wiki/Tangent_developable).
 
 <table>
     <tr>
