@@ -1,5 +1,3 @@
-## Accumulator geometries
-
 The backward Monte Carlo code can accumulate photons that reach the surface in three different geometries that will be appropriate for different conditions being simulated and different intended uses of those simulations.
 
 Regardless of the accumulator, all simulations also return the direct transmission (contribution from photons that were not scattered between the surface and the sensor). The default is to simulate with an infinitesimal FOV (directional sensor) such that direct transmission occurs only at {0,0} and in absence of scattering events. Note that there is no relation between the Instantaneous Field of View (IFOV, the surface area projection of the FOV) and the resolution and geometry of the accumulator. For finite FOVs, direct transmittance occur from surface elements within the IFOV for photons that were not scattered between the surface and the sensor. That is, the diffuse transmission of photons is followed even over surface elements within the IFOV. 
