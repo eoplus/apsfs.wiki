@@ -49,6 +49,8 @@ An alternative representation can be made if the sectors are projected (disk to 
     </tr>
 </table>
 
+Note that the axis of the planar projection of the disk are chosen such as to make indexing of the data simpler. The first element of the first column is at the first mid point for the average density PSF and at the first break point for the cumulative PSF.
+
 The break points indicating the limits of each annulus and the mid point of each annulus are also returned, but the break points and mid points of the azimuths are not returned since they are fixed: the sectorial geometry subdivide the annuli in constant spacing of 1&deg;, from 0&deg; to 360&deg;. The other conventions used for this geometry are the same as for the annular geometry.
 
 ### Grid geometry
