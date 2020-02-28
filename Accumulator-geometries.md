@@ -49,7 +49,7 @@ An alternative representation can be made if the sectors are projected (disk to 
     </tr>
 </table>
 
-Note that the axis of the planar projection of the disk are chosen such as to make indexing of the data simpler. The first element of the first column is at the first mid point for the average density PSF and at the first break point for the cumulative PSF.
+Note that the axis of the planar projection of the disk were chosen such as to make indexing of the data simpler. The first element of the first column is at the first mid point for the average density PSF and at the first break point for the cumulative PSF.
 
 The break points indicating the limits of each annulus and the mid point of each annulus are also returned, but the break points and mid points of the azimuths are not returned since they are fixed: the sectorial geometry subdivide the annuli in constant spacing of 1&deg;, from 0&deg; to 360&deg;. The other conventions used for this geometry are the same as for the annular geometry.
 
@@ -69,6 +69,8 @@ where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g_{i,j}"
         <td><img src="images/grid_cumulative_psf.png" width="300"></td>
     </tr>
 </table>
+
+Here as well, that the axis were chosen such as to make indexing of the data simpler. The first element of the first column is at the first mid point for the average density PSF and at the first break point for the cumulative PSF.
 
 The break points indicating the limits of each grid cell and the mid point of each cell are also returned, both as single vectors as they are the same for x and y. Other conventions used in this geometry are:
 the center cell has limits <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\{-\Delta&space;x/2,&space;\Delta&space;x/2\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\{-\Delta&space;x/2,&space;\Delta&space;x/2\}" title="\{-\Delta x/2, \Delta x/2\}" /></a> such that its center is at {0,0}. From those limits of the center cell, the next limits are spaced by the requested resolution up to the nearest value to the <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pm" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pm" title="\pm" /></a>extent. A lower and an upper limit at -infinity and infinity are added at the extremes in each dimension, to capture photons in the area beyond the <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pm" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pm" title="\pm" /></a>extent.
