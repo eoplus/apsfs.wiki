@@ -1,5 +1,8 @@
 ADD HERE: theory on the MC integration and environmental signal as in Tanre et al. 1981
 
+But it is important to keep in mind that Monte Carlo methods are based on integration and cannot provide directly the PSF related to the area elements, but the PSF integrated over finite areas. With the area know, it is possible to calculate 
+
+
 To simulate an APSF the primary step is to define the atmospheric properties. The following information are required:
 
 * Aerosol properties:
