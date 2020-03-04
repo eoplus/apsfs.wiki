@@ -1,3 +1,5 @@
+Since the Atmospheric Point Spread Function (APSF) describe the (relative) magnitude of the contribution of each surface area element to the signal received by the sensor, it is necessary to resort to Radiative Transfer theory for its simulation. Radiative transfer deals with the propagation of electromagnetic energy in a scattering medium. 
+
 ADD HERE: theory on the MC integration and environmental signal as in Tanre et al. 1981
 
 But it is important to keep in mind that Monte Carlo methods are based on integration and cannot provide directly the PSF related to the area elements, but the PSF integrated over finite areas. With the area know, it is possible to calculate 
