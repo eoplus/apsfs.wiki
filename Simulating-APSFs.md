@@ -3,6 +3,9 @@ ADD HERE: theory on the MC integration and environmental signal as in Tanre et a
 But it is important to keep in mind that Monte Carlo methods are based on integration and cannot provide directly the PSF related to the area elements, but the PSF integrated over finite areas. With the area know, it is possible to calculate 
 
 
+
+The scheme of the right most figure illustrate how this code simulates the Atmospheric Point Spread Function with Backward Monte Carlo Radiative Transfer simulations, by using yet another symmetry: the photon paths from surface to sensor have the same probability as the reversed paths from sensor to surface. 
+
 To simulate an APSF the primary step is to define the atmospheric properties. The following information are required:
 
 * Aerosol properties:
