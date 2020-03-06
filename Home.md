@@ -6,5 +6,5 @@ This user guide presents the code to simulate Atmospheric Point Spread Functions
 2. [Simulating APSFs](https://github.com/AlexCast/apsfs/wiki/Simulating-APSFs)
     1. [Atmospheric profile](https://github.com/AlexCast/apsfs/wiki/Atmospheric-profile)
     2. [Accumulator geometries](https://github.com/AlexCast/apsfs/wiki/Accumulator-geometries)
-
+3. [Fitting and reconstructing APSFs](https://github.com/AlexCast/apsfs/wiki/Fitting-and-reconstructing-APSFs)
 **NOTE: Wiki is under construction...**
