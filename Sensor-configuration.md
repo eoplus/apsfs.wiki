@@ -2,11 +2,11 @@ The code allows the user to specify three properties of the sensor: its vertical
 
 ### Position
 
-Vertical position is specified in Km above the surface. As an example, [COMS](https://en.wikipedia.org/wiki/Chollian) is at an altitude of 35.786 km, [Sentinel-2](https://en.wikipedia.org/wiki/Sentinel-2) at 786 km, [Landsat 8](https://en.wikipedia.org/wiki/Landsat_8) is at 705 km, and the cubesats of the Planet Labs [Flock constellation](https://en.wikipedia.org/wiki/Planet_Labs) fly at about 475 km. Horizontal position cannot be set directly by the user. The PSF as a convolution filter by definition requires that the observation target be at the center of the geometry. Therefore, when viewing at directions away from nadir, the sensor horizontal position is automatically shifted as necessary to point to the origin of the coordinate system.
+Vertical position is specified in km above the surface. As an example, [COMS](https://en.wikipedia.org/wiki/Chollian) is at an altitude of 35.786 km, [Sentinel-2](https://en.wikipedia.org/wiki/Sentinel-2) at 786 km, [Landsat 8](https://en.wikipedia.org/wiki/Landsat_8) is at 705 km, and the cubesats of the Planet Labs [Flock constellation](https://en.wikipedia.org/wiki/Planet_Labs) fly at about 475 km. Horizontal position cannot be set directly by the user. The PSF as a convolution filter by definition requires that the observation target be at the center of the geometry. Therefore, when viewing at directions away from nadir, the sensor horizontal position is automatically shifted as necessary to point to the origin of the coordinate system.
 
 ### Field of View
 
-The default configuration is to simulate a sensor with an infinitesimal FOV (directional sensor). Finite FOVs can have any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;2\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;2\pi" title="2\pi" /></a>). Note that FOV is used here a full angle definition. It is assumed that the angular response of the sensor is constant within its FOV and photons are initiated in a uniform ramdon direction within the FOV.
+The default configuration is to simulate a sensor with an infinitesimal FOV (directional sensor). Finite (conical) FOVs can have any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;2\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;2\pi" title="2\pi" /></a>). Note that FOV is used here a full angle definition. It is assumed that the angular response of the sensor is constant within its FOV and photons are initiated in a uniform ramdon direction within the FOV.
 
 ### View angle
 
