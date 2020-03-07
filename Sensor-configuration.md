@@ -2,7 +2,7 @@ The code allows the user to specify three properties of the sensor: its vertical
 
 ### Position
 
-Vertical position is specified in Km above the surface. As an example, [COMS](https://en.wikipedia.org/wiki/Chollian) is at an altitude of 35.786 Km, [Sentinel-2](https://en.wikipedia.org/wiki/Sentinel-2) at 786 km, [Landsat 8](https://en.wikipedia.org/wiki/Landsat_8) is at 705 Km, and the Dove cubesats of the Planet Labs [Flock Constellation](https://en.wikipedia.org/wiki/Planet_Labs) fly at about 475 Km. Horizontal position cannot be set directly by the user. The PSF as a convolution filter by definition requires that the observation target be at the center of the geometry. Therefore, when viewing at directions away from nadir, the senor horizontal position is shifted as necessary to point to the origin of the coordinate system.
+Vertical position is specified in Km above the surface. As an example, [COMS](https://en.wikipedia.org/wiki/Chollian) is at an altitude of 35.786 km, [Sentinel-2](https://en.wikipedia.org/wiki/Sentinel-2) at 786 km, [Landsat 8](https://en.wikipedia.org/wiki/Landsat_8) is at 705 km, and the cubesats of the Planet Labs [Flock constellation](https://en.wikipedia.org/wiki/Planet_Labs) fly at about 475 km. Horizontal position cannot be set directly by the user. The PSF as a convolution filter by definition requires that the observation target be at the center of the geometry. Therefore, when viewing at directions away from nadir, the sensor horizontal position is automatically shifted as necessary to point to the origin of the coordinate system.
 
 ### Field of View
 
