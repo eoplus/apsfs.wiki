@@ -16,7 +16,6 @@ The view azimuth angle of the simulation cannot be changed by the user and is de
 
 If in combination with a finite FOV, the initial random photon direction within its FOV is projected from the viewing reference frame.
 
-
 <table>
     <tr>
         <td><b>Previous:</b>  <a href="https://github.com/AlexCast/apsfs/wiki/Accumulator-geometries">Accumulator geometries</a></td>
