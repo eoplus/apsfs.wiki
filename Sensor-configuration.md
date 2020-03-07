@@ -13,3 +13,11 @@ The default configuration is to simulate a sensor with an infinitesimal [FOV](ht
 The view angle can be specified to any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pi" title="\pi" /></a>) and is specified from nadir. This definition is not equal to the view incident angle commonly reported for remote sensors (reference to the local zenith) due to Earth's curvature. As an example, the [Operational Land Imager](https://en.wikipedia.org/wiki/Operational_Land_Imager) (OLI) onboard Landsat 8 has a cross-track view angle range of <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pm" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pm" title="\pm" /></a>7.15°, while the [Multispectral Instrument](https://en.wikipedia.org/wiki/Sentinel-2) (MSI) onboard Sentinel-2 has a cross-track vieweing angle range of <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pm" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pm" title="\pm" /></a>11.9°. [CHRIS](https://en.wikipedia.org/wiki/PROBA) onboard PROBA-1 acquires imagery at 5 view angles (-55°, -36°, 0°, 36° and 55°) and [Pléiades](https://en.wikipedia.org/wiki/Pleiades_(satellite)) has pointing capabilities with maximum view angle of <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pm" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pm" title="\pm" /></a>47°.
 
 If in combination with a finite FOV, the initial random photon direction within its FOV is projected from the viewing reference frame.
+
+
+<table>
+    <tr>
+        <td>**Prevous: ** </td>
+        <td>**Next: ** </td>
+    </tr>
+</table>
