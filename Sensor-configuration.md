@@ -10,4 +10,4 @@ The default configuration is to simulate a sensor with an infinitesimal [FOV](ht
 
 ### View angle
 
-The view angle can be specified to any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pi" title="\pi" /></a>). If in combination with a finite FOV, the initial random photon direction within its FOV is projected from the viewing reference frame.
+The view angle can be specified to any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pi" title="\pi" /></a>). If in combination with a finite FOV, the initial random photon direction within its FOV is projected from the viewing reference frame. The Operational Land Imager onboard Landsat 8 has a cross-track view angle range of <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pm" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pm" title="\pm" /></a>7.15 degrees.
