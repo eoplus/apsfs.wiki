@@ -1,4 +1,4 @@
-The code allows the user to specify three properties of the sensor: its vertical position, view angle and Field of View (FOV). 
+The code allows the user to specify three properties of the sensor: its vertical position, Field of View (FOV) and view angle. 
 
 ### Position
 
@@ -6,7 +6,7 @@ Vertical position is specified in km above the surface. As an example, [COMS](ht
 
 ### Field of View
 
-The default configuration is to simulate a sensor with an infinitesimal FOV (directional sensor). Finite (conical) FOVs can have any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;2\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;2\pi" title="2\pi" /></a>). Note that FOV is used here a full angle definition. It is assumed that the angular response of the sensor is constant within its FOV and photons are initiated in a uniform ramdon direction within the FOV.
+The default configuration is to simulate a sensor with an infinitesimal [FOV](https://en.wikipedia.org/wiki/Field_of_view) (directional sensor). Finite (conical) FOVs can have any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;2\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;2\pi" title="2\pi" /></a>). Note that FOV is used here a full angle definition. It is assumed that the angular response of the sensor is constant within its FOV and photons are initiated in a uniform ramdon direction within the FOV.
 
 ### View angle
 
