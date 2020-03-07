@@ -7,6 +7,7 @@ This user guide presents the code to simulate Atmospheric Point Spread Functions
     1. [Aerosol properties](https://github.com/AlexCast/apsfs/wiki/Aerosol-properties)
     2. [Atmospheric profile](https://github.com/AlexCast/apsfs/wiki/Atmospheric-profile)
     3. [Accumulator geometries](https://github.com/AlexCast/apsfs/wiki/Accumulator-geometries)
+    4. [Sensor configuration](https://github.com/AlexCast/apsfs/wiki/Sensor-configuration)
 3. [Fitting and reconstructing APSFs](https://github.com/AlexCast/apsfs/wiki/Fitting-and-reconstructing-APSFs)
 
 
