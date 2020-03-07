@@ -6,8 +6,8 @@ Vertical position is specified in km above the surface. As an example, [COMS](ht
 
 ### Field of View
 
-The default configuration is to simulate a sensor with an infinitesimal [FOV](https://en.wikipedia.org/wiki/Field_of_view) (directional sensor). Finite (conical) FOVs can have any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;2\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;2\pi" title="2\pi" /></a>). Note that FOV is used here a full angle definition. It is assumed that the angular response of the sensor is constant within its FOV and photons are initiated in a uniform ramdon direction within the FOV.
+The default configuration is to simulate a sensor with an infinitesimal [FOV](https://en.wikipedia.org/wiki/Field_of_view) (directional sensor). Finite (conical) FOVs can have any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;2\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;2\pi" title="2\pi" /></a>). Note that FOV is used here a full angle definition and is centered on the viewing direction. It is assumed that the angular response of the sensor is constant within its FOV and photons are initiated in a uniform random direction within the FOV. 
 
 ### View angle
 
-Any view angle can be specified between [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pi" title="\pi" /></a>). The initial random photon direction within its FOV will be projected into the 
+The view angle can be specified to any value in the interval [0,<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\pi" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\pi" title="\pi" /></a>). If in combination with a finite FOV, the initial random photon direction within its FOV is projected from the viewing reference frame.
