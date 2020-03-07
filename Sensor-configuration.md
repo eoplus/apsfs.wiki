@@ -18,6 +18,6 @@ If in combination with a finite FOV, the initial random photon direction within 
 <table>
     <tr>
         <td><b>Previous:</b>  <a href="https://github.com/AlexCast/apsfs/wiki/Accumulator-geometries">Accumulator geometries</a></td>
-        <td><b>Next:</b> </td>
+        <td><b>Next:</b> <a href="https://github.com/AlexCast/apsfs/wiki/Fitting-and-reconstructing-APSFs">Fitting and reconstructing APSFs</a></td>
     </tr>
 </table>
