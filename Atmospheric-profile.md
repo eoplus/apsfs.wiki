@@ -18,7 +18,7 @@ The number of rows depends on the distance between the sensor and the surface an
   <figcaption>Fig.1 - Workflow for generating the atmosphere optical profile. Boxes in blue are values calculated with functions of this package while orange boxes need to be supplied by the user, although the package distribute sample data. Grey boxes are R functions.</figcaption>
 </figure>
 
-
+<br>
 <table>
     <tr>
         <td><b>Previous:</b>  <a href="https://github.com/AlexCast/apsfs/wiki/Aerosol-properties">Aerosol properties</a></td>
