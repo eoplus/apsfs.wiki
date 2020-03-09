@@ -36,3 +36,10 @@ To simulate an APSF the primary step is to define the atmospheric properties. Th
 
 
 The function `atm_prfl` helps to build such a matrix. It requires as inputs a atmospheric profile of pressure at specified heights, the aerosol optical thickness at surface, the aerosol scale height in Km, the aerosol single scattering albedo and the Rayleigh optical thickness at surface
+
+<table>
+    <tr>
+        <td><b>Previous:</b>  <a href="https://github.com/AlexCast/apsfs/wiki/Introduction">Introduction</a></td>
+        <td><b>Next:</b> <a href="https://github.com/AlexCast/apsfs/wiki/Aerosol-properties">Aerosol properties</a></td>
+    </tr>
+</table>
