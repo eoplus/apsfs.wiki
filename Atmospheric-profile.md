@@ -17,3 +17,10 @@ The number of rows depends on the distance between the sensor and the surface an
   <img src="images/workflow_atm_prfl.png">
   <figcaption>Fig.1 - Workflow for generating the atmosphere optical profile. Boxes in blue are values calculated with functions of this package while orange boxes need to be supplied by the user, although the package distribute sample data. Grey boxes are R functions.</figcaption>
 </figure>
+
+<table>
+    <tr>
+        <td><b>Previous:</b>  <a href="https://github.com/AlexCast/apsfs/wiki/Aerosol-properties">Aerosol properties</a></td>
+        <td><b>Next:</b> <a href="https://github.com/AlexCast/apsfs/wiki/Accumulator-geometries">Accumulator geometries</a></td>
+    </tr>
+</table>
