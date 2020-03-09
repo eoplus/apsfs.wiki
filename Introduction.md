@@ -20,5 +20,9 @@ In practice the PSF is a convolution filter, hence our description as a array of
 
 The Wikipedia entry on the [PSF](https://en.wikipedia.org/wiki/Point_spread_function) is a good source of information and has interesting examples.
 
-
-**Next**: [Simulating APSFs](https://github.com/AlexCast/apsfs/wiki/Simulating-APSFs)
+<table>
+    <tr>
+        <td><b>Previous:</b>  <a href="https://github.com/AlexCast/apsfs/wiki">Home</a></td>
+        <td><b>Next:</b> <a href="https://github.com/AlexCast/apsfs/wiki/Simulating-APSFs">Simulating APSFs</a></td>
+    </tr>
+</table>
