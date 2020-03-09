@@ -19,6 +19,8 @@ The number of rows depends on the distance between the sensor and the surface an
 </figure>
 
 <br>
+<br>
+<br>
 <table>
     <tr>
         <td><b>Previous:</b>  <a href="https://github.com/AlexCast/apsfs/wiki/Aerosol-properties">Aerosol properties</a></td>
