@@ -14,7 +14,7 @@ This validation attempts to reproduce the results presented by Dieder Tanré, Ma
 There is a small difference in the aerosol profile, despite the same source. Our values are reproduced from Table 3 of [McClatchey _et al._ (1971)](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwiq1szbzpLoAhUOPewKHcdxCYMQFjAAegQICBAB&url=https%3A%2F%2Fapps.dtic.mil%2Fdtic%2Ftr%2Ffulltext%2Fu2%2F726116.pdf&usg=AOvVaw1xd868xcFDKe_aTNjt4UKX). Those small differences propagate to the integrated vertical aerosol extinction, <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\tau_{\text{a}}(\lambda)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\tau_{\text{a}}(\lambda)" title="\tau_{\text{a}}(\lambda)" /></a> (Table 1). To minimize differences between the studies, our vertical optical thickness profiles, <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\tau_{\text{z}}(\lambda)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\tau_{\text{z}}(\lambda)" title="\tau_{\text{z}}(\lambda)" /></a>, were normalized to the same values at surface as in the original study. Those changes are prior to the simulation of the APSFs. Only the standard profiles for 5 and 23 km visibility were used.
 
 <table align="center">
-   <caption>Table 1 - Vertical optical thickness calculated from the base data of McClatchey et al. (1971)</caption>
+   <caption>Table 1 - Vertical optical thickness calculated from the base data of McClatchey et al. (1971).</caption>
     <tr>
         <td></td>
         <td>Original</td>
@@ -58,4 +58,4 @@ Interestingly, the only clear difference between our results is the Rayleigh cur
 
 ### Validation 02
 
-The same model used in the previous study was implemented on the radiative transfer code 6SV.
+The same model used in the previous study was implemented on the radiative transfer code 6SV of Eric F. Vermote, Dieder Tanré, Jean-Luc Deuzé, Maurice Herman and Jean-Jacques Morcrette ([Second Simulation of the Satellite Signal in the Solar Spectrum, 6S: An Overview](https://ieeexplore.ieee.org/abstract/document/581987), 1997). It was implemented as an average aerosol model. The vertical aerosol profile is not specified and the APSFs are computed here with the previous MC23 profile. The objective is to evaluate the effect of sensor altitude and view angle.
