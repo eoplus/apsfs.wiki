@@ -7,7 +7,7 @@ This validation attempts to reproduce the results presented by Dieder Tanré, Ma
 <table>
     <tr>
         <td><img src="images/val_tanre81_fig01.png" width="450"></td>
-        <td><img src="images/val_tanre81_fig01.png" width="450"></td>
+        <td><img src="images/val_tanre81_fig02.png" width="450"></td>
     </tr>
 </table>
 
@@ -45,7 +45,7 @@ There is a small difference in the aerosol profile, despite the same source. Our
     </tr>
 </table>
 
-The following figures are equivalent to the their Fig. 5 and 6, showing the normalized cumulative distribution function of the diffusely transmitted photons with respect to radial distance from point of observation. Results for models MC23 and MC05 include the interaction of Rayleigh and aerosol scattering.
+The following figures are equivalent to the their Fig. 5 and 6, showing the normalized cumulative distribution function of the diffusely transmitted photons with respect to radial distance from point of observation. Results for models MC23 and MC05 include the interaction of Rayleigh and aerosol scattering. Interestingly, the only clear difference is the Rayleigh curve at 850 nm. In the original work, it reaches 0.5 at 5 km, but since the Rayleigh phase function is not dependent on wavelength, that difference would have to arise from the optical thickness effect alone, which their research show to be minor (in terms of spatial pattern of the APSF). It could be an error during the production of the original image.
 
 <table>
     <tr>
