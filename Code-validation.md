@@ -4,7 +4,29 @@ The code was validate against results from previous studies. We own a lot to the
 
 This validation attempts to reproduce the results presented by Dieder Tanré, Maurice Herman and Pierre-Yves Deschamps in their study [_Influence of the background contribution upon space measurements of ground reflectance_](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-20-20-3676) (1981). The the same base data for aerosol size distribution and vertical profile were used for input to Mie calculations and as model atmospheres for Monte Carlo calculations. The phase function and vertical profile are reproduced below. There is a small difference in the aerosol profile, despite the same source. Our values are reproduced from Table 3 of [McClatchey _et al._ (1971)](https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=2ahUKEwiq1szbzpLoAhUOPewKHcdxCYMQFjAAegQICBAB&url=https%3A%2F%2Fapps.dtic.mil%2Fdtic%2Ftr%2Ffulltext%2Fu2%2F726116.pdf&usg=AOvVaw1xd868xcFDKe_aTNjt4UKX). Due to those small differences, the integrated vertical aerosol extinction, <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\tau_{\text{a}}(\lambda)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\tau_{\text{a}}(\lambda)" title="\tau_{\text{a}}(\lambda)" /></a>, had small differences. Only the standard profiles for 5 and 23 km visibility were used.
 
-
+<table>
+    <tr>
+        <td>Wavelength</td>
+        <td>MC23</td>
+        <td>apsfs</td>
+        <td>MC05</td>
+        <td>apsfs</td>
+    </tr>
+    <tr>
+        <td>450</td>
+        <td>0.2801</td>
+        <td>0.2929</td>
+        <td>0.9305</td>
+        <td>1.0224</td>
+    </tr>
+    <tr>
+        <td>850</td>
+        <td>0.1550</td>
+        <td>0.1637</td>
+        <td>0.5151</td>
+        <td>0.5713</td>
+    </tr>
+</table>
 
 ADD FIGURE 1 - AEROSOL PHASE FUNCTION AND VERTICAL PROFILE (CUMULATIVE?)
 
