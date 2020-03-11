@@ -1,4 +1,4 @@
-The code was validate against results from previous studies. We own a lot to them for laying out the path for this application. In this section, we describe our attempts to replicate published results concerning APSFs. To avoid copyright infringement, our reconstruction of the results are presented here, with indication to the original figure numbers and links to the online article.
+The development and validation of this code owns to previous studies for laying out the path. In this section, we describe our attempts to replicate published results concerning APSFs. To avoid copyright infringement, our reconstruction of the results are presented here, with indication to the original figure numbers and links to the online article.
 
 ### Validation 01
 
