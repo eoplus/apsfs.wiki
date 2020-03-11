@@ -62,8 +62,17 @@ The same model used in the previous study was implemented on the radiative trans
 
 The images below show the effect of sensor altitude when close to the surface, for Rayleigh and aerosols, and are equivalent to Fig. 2 and 3 of the SUBROUTINE ENVIRO section.
 
-ADD HERE - Rayleigh and Aerosol f(r) dependence on altitude.
+<table>
+    <tr>
+        <td><img src="images/val_6sv_fig02.png" width="450"></td>
+        <td><img src="images/val_6sv_fig02.png" width="450"></td>
+    </tr>
+</table>
 
 The images below show the effect of view angle, for Rayleigh and aerosols, and are equivalent to Fig. 4a and 4b of the SUBROUTINE ENVIRO section.
-
-ADD HERE - Rayleigh and Aerosol f(r) dependence on view angle.
+<table>
+    <tr>
+        <td><img src="images/val_6sv_fig04a.png" width="450"></td>
+        <td><img src="images/val_6sv_fig04b.png" width="450"></td>
+    </tr>
+</table>
