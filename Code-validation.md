@@ -2,7 +2,7 @@ The code was validate against results from previous studies. We own a lot to the
 
 ### Validation 01
 
-This validation attempts to reproduce the results presented by Dieder Tanré, Maurice Herman and Pierre-Yves Deschamps in their study [_Influence of the background contribution upon space measurements of ground reflectance_](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-20-20-3676) (1981). The the same base data for aerosol size distribution and vertical profile were used for input to Mie calculations and as model atmospheres for Monte Carlo calculations. The phase function and vertical profile are reproduced below (equivalent to Fig. 1 and 2 in the original study). 
+This validation attempts to reproduce the results presented by Dieder Tanré, Maurice Herman and Pierre-Yves Deschamps in their study [Influence of the background contribution upon space measurements of ground reflectance](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-20-20-3676) (1981). The the same base data for aerosol size distribution and vertical profile were used for input to Mie calculations and as model atmospheres for Monte Carlo calculations. The phase function and vertical profile are reproduced below (equivalent to Fig. 1 and 2 in the original study). 
 
 <table>
     <tr>
@@ -59,3 +59,11 @@ Interestingly, the only clear difference between our results is the Rayleigh cur
 ### Validation 02
 
 The same model used in the previous study was implemented on the radiative transfer code 6SV of Eric F. Vermote, Dieder Tanré, Jean-Luc Deuzé, Maurice Herman and Jean-Jacques Morcrette ([Second Simulation of the Satellite Signal in the Solar Spectrum, 6S: An Overview](https://ieeexplore.ieee.org/abstract/document/581987), 1997). It was implemented as an average aerosol model. The vertical aerosol profile is not specified and the APSFs are computed here with the previous MC23 profile. The objective is to evaluate the effect of sensor altitude and view angle against the figures provided in the [6SV User Manual Part 2](http://6s.ltdri.org/pages/manual.html), section SUBROUTINE ENVIRO.
+
+The images below show the effect of sensor altitude when close to the surface, for Rayleigh and aerosols, and are equivalent to Fig. 2 and 3 of the SUBROUTINE ENVIRO section.
+
+ADD HERE - Rayleigh and Aerosol f(r) dependence on altitude.
+
+The images below show the effect of view angle, for Rayleigh and aerosols, and are equivalent to Fig. 4a and 4b of the SUBROUTINE ENVIRO section.
+
+ADD HERE - Rayleigh and Aerosol f(r) dependence on view angle.
