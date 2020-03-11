@@ -9,6 +9,6 @@ This user guide presents the code to simulate Atmospheric Point Spread Functions
     3. [Accumulator geometries](https://github.com/AlexCast/apsfs/wiki/Accumulator-geometries)
     4. [Sensor configuration](https://github.com/AlexCast/apsfs/wiki/Sensor-configuration)
 3. [Fitting and reconstructing APSFs](https://github.com/AlexCast/apsfs/wiki/Fitting-and-reconstructing-APSFs)
-
+4. [Code validation](https://github.com/AlexCast/apsfs/wiki/Code-validation)
 
 **NOTE: Wiki is under construction...**
