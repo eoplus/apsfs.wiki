@@ -54,7 +54,7 @@ The following figures are equivalent to the their Fig. 5 and 6, showing the norm
     </tr>
 </table>
 
-Interestingly, the only clear difference is the Rayleigh curve at 850 nm. In the original work, it reaches 0.5 at 5 km, but since the Rayleigh phase function is not dependent on wavelength, that difference would have to arise from the optical thickness effect alone, which their research show to be minor (in terms of spatial pattern of the APSF). It could be an error during the production of the original image.
+Interestingly, the only clear difference between our results is the Rayleigh curve at 850 nm. In the original work, it reaches 0.5 at 5 km, but since the Rayleigh phase function is not dependent on wavelength, that difference would have to arise from the optical thickness effect alone, which their research show to be minor (in terms of spatial pattern of the APSF). Our values for the vertical Rayleigh optical thickness were the same. It could be an error during the production of the original image.
 
 ### Validation 02
 
