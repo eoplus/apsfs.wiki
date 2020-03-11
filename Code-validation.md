@@ -65,7 +65,7 @@ The images below show the effect of sensor altitude when close to the surface, f
 <table>
     <tr>
         <td><img src="images/val_6sv_fig02.png" width="450"></td>
-        <td><img src="images/val_6sv_fig02.png" width="450"></td>
+        <td><img src="images/val_6sv_fig03.png" width="450"></td>
     </tr>
 </table>
 
