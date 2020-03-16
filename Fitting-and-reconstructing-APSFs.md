@@ -18,7 +18,7 @@ And its derivative is:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{dF(r)}{dr}&space;=&space;2\pi&space;f(r)r&space;\\&space;\therefore&space;\,&space;f(r)&space;=&space;\frac{dF(r)}{2\pi&space;rdr}." target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{dF(r)}{dr}&space;=&space;2\pi&space;f(r)r&space;\\&space;\therefore&space;\,&space;f(r)&space;=&space;\frac{dF(r)}{2\pi&space;rdr}." title="\frac{dF(r)}{dr} = 2\pi f(r)r \\ \therefore \, f(r) = \frac{dF(r)}{2\pi rdr}." /></a>
 
-To estimate the (numerical) derivative from the points where the CDF is calculated it is necessary to fit an interpolating function. Those relations are presented in graphical format below.
+This derivative does not have an analytical solution and must to be estimated with numerical methods, which requires that the CDF be described by an interpolating function. Those relations are presented in graphical format below.
 
 ADD HERE - DISCRETE PSF AS A BAR PLOT, THAN A CUMULATIVE DISTRIBUTION AT R POINTS ALIGNED WITH RIGHT LIMIT OF BARS.
 
