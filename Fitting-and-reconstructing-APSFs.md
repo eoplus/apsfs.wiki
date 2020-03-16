@@ -22,7 +22,7 @@ To estimate the (numerical) derivative from the points where the CDF is calculat
 
 ADD HERE - DISCRETE PSF AS A BAR PLOT, THAN A CUMULATIVE DISTRIBUTION AT R POINTS ALIGNED WITH RIGHT LIMIT OF BARS.
 
-The 
+The model chosen to fit the annular CDF with respect to radius is a modification of the two term exponential function commonly used to fit univariate APSF CDF, including an additional term and pressure dependence. The model is described as:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=F(r)&space;=&space;c_1^{'}&space;-&space;(c_2^{'}&space;e^{c_3^{'}&space;r}&space;&plus;&space;c_4^{'}&space;e^{c_5^{'}&space;r}&space;&plus;&space;c_6^{'}&space;e^{c_7^{'}&space;r})," target="_blank"><img src="https://latex.codecogs.com/gif.latex?F(r)&space;=&space;c_1^{'}&space;-&space;(c_2^{'}&space;e^{c_3^{'}&space;r}&space;&plus;&space;c_4^{'}&space;e^{c_5^{'}&space;r}&space;&plus;&space;c_6^{'}&space;e^{c_7^{'}&space;r})," title="F(r) = c_1^{'} - (c_2^{'} e^{c_3^{'} r} + c_4^{'} e^{c_5^{'} r} + c_6^{'} e^{c_7^{'} r})," /></a>
 
@@ -36,7 +36,7 @@ The
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_5^{'}&space;=&space;c_5," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_5^{'}&space;=&space;c_5," title="c_5^{'} = c_5," /></a>
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_6^{'}&space;=&space;(c_1^{'}&space;-&space;c_2^{'})&space;*&space;(1&space;-&space;c_4)," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_6^{'}&space;=&space;(c_1^{'}&space;-&space;c_2^{'})&space;*&space;(1&space;-&space;c_4)," title="c_6^{'} = (c_1^{'} - c_2^{'}) * (1 - c_4)," /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_6^{'}&space;=&space;(c_1^{'}&space;-&space;c_2^{'})(1&space;-&space;c_4)," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_6^{'}&space;=&space;(c_1^{'}&space;-&space;c_2^{'})(1&space;-&space;c_4)," title="c_6^{'} = (c_1^{'} - c_2^{'})(1 - c_4)," /></a>
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_7^{'}&space;=&space;c_6," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_7^{'}&space;=&space;c_6," title="c_7^{'} = c_6," /></a>
 
