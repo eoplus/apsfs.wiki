@@ -65,11 +65,11 @@ legend("bottomright",  "Model fit", lty = 1, col = "red", bty = "n")
 
 <table>
     <tr>
-        <td><img src="images/convergence_annular.png" width="300"></td>
-        <td><img src="images/convergence_annular_2.png" width="300"></td>
+        <td><img src="images/convergence_annular.png" width="325"></td>
+        <td><img src="images/convergence_annular_2.png" width="325"></td>
     </tr>
     <tr>
-        <td><img src="images/convergence_annular_3.png" width="300"></td>
-        <td><img src="images/convergence_annular_4.png" width="300"></td>
+        <td><img src="images/convergence_annular_3.png" width="325"></td>
+        <td><img src="images/convergence_annular_4.png" width="325"></td>
     </tr>
 </table>
