@@ -18,7 +18,7 @@ And its derivative is:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{dF(r)}{dr}&space;=&space;2\pi&space;f(r)r&space;\\&space;\therefore&space;\,&space;f(r)&space;=&space;\frac{dF(r)}{2\pi&space;rdr}." target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{dF(r)}{dr}&space;=&space;2\pi&space;f(r)r&space;\\&space;\therefore&space;\,&space;f(r)&space;=&space;\frac{dF(r)}{2\pi&space;rdr}." title="\frac{dF(r)}{dr} = 2\pi f(r)r \\ \therefore \, f(r) = \frac{dF(r)}{2\pi rdr}." /></a>
 
-Since the cumulative distribution can be calculated only at the radial break points of the Monte Carlo simulation, it is necessary to fit a model to described the CDF curve and numerically calculate the derivative. Those relations are presented in graphical format below.
+Since the cumulative distribution can be computed only at the radial break points of the Monte Carlo simulation, it is necessary to fit a model for a continuous description of the CDF curve and numerically calculate the derivative. Those relations are presented in graphical format below.
 
 ADD HERE - DISCRETE PSF AS A BAR PLOT, THAN A CUMULATIVE DISTRIBUTION AT R POINTS ALIGNED WITH RIGHT LIMIT OF BARS.
 
