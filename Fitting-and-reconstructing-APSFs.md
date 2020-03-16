@@ -48,9 +48,18 @@ where pressure is the atmospheric pressure at the surface (mbar), <a href="https
 data(asim)
 psfl  <- asim["con"] # Note that input to fit_annular must be a list!
 fit   <- fit_annular(psfl, norm = TRUE, nstart = 30)
+
+par(mfcol = c(1, 2))
 # Check visually that the optimization found a global minimum if
 # the sorted statistics (Mean Absolute Relative Error) reaches a stable
-# minima
-plot(fit$mare_seq, xlab = "Iteration", ylab = "MARE")
+# minima:
+plot(fit$mare_seq, xlab = "Iteration", ylab = "MARE", type = "o")
+# Compare data and model:
+x     <- asim[["con"]]$bin_brks
+est   <- predict_annular(x, fit, type = "cumpsf")
+plot(x, cum_psf(asim[["con"]]), xlab = "Radius (km)", ylab = "CDF", 
+  xaxs = "i", yaxs = "i")
+lines(x, est,  lwd = 2, col = "red")
+legend("bottomright",  "Model fit", lty = 1, col = "red", bty = "n")
 ```
 
