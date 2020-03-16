@@ -20,7 +20,7 @@ And its derivative is:
 
 Since the cumulative distribution can be computed only at the radial break points of the Monte Carlo simulation, it is necessary to fit a model for a continuous description of the CDF curve and numerically calculate the derivative. Those relations are presented in graphical format below.
 
-<img src="images/cumintegral_annular_fit_edu.png" width="450">
+<img src="images/cumintegral_annular_fit_edu.png" width="650">
 
 The model chosen to fit the annular CDF with respect to radius is a modification of the two term exponential function commonly used to fit univariate APSF CDF, including an additional term and pressure dependence. The model is described as:
 
