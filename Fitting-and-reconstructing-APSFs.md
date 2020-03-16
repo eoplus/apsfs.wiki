@@ -42,28 +42,42 @@ The model chosen to fit the annular CDF with respect to radius is a modification
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;P&space;=&space;\text{pressure}&space;/&space;1013.25," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;P&space;=&space;\text{pressure}&space;/&space;1013.25," title="P = \text{pressure} / 1013.25," /></a>
 
-where pressure is the atmospheric pressure at the surface (mbar), <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2" title="c_2" /></a> to <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_6" title="c_6" /></a> are fitted parameters and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_1" title="c_1" /></a> is the total fraction of diffusely transmitted photons (will equal 1 if APSF is normalized). Note that <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" title="c_2^{'} + c_4^{'} + c_6^{'} = c_1" /></a>. This model can be fitted with the function `fit_annular` and solved at requested radial positions with the function `predict_annular`.
+where pressure is the atmospheric pressure at the surface (mbar), <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2" title="c_2" /></a> to <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_6" title="c_6" /></a> are fitted parameters and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_1" title="c_1" /></a> is the total fraction of diffusely transmitted photons (will equal 1 if APSF is normalized). Note that <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" title="c_2^{'} + c_4^{'} + c_6^{'} = c_1" /></a>. This model can be fitted with the function `fit_annular` and solved at requested radial positions with the function `predict_annular` (unidimensional) or `predict_grid` (bidimensional).
 
-The predictions can be of three types: (1) `"cpsf"` solves for the cumulative of the PSF; (2) `"dpsf"` solves for the numeric derivative of the cumulative distribution to retrieve the density PSF; and (3) `"psf"` uses the density PSF and the quadrature rule to calculate the integral density PSF over the annulus area (discrete PSF).
+The predictions can be of three types: (1) `"cpsf"` solves for the cumulative of the PSF; (2) `"dpsf"` solves for the numeric derivative of the cumulative distribution to retrieve the density PSF; and (3) `"psf"` uses the density PSF and the quadrature rule to calculate the integral density PSF over the annulus (or grid cell) area (discrete PSF).
+
+The unidimensional predictions are presented below:
 
 ```r
 data(asim)
 psfl  <- asim["con"] # Note that input to fit_annular must be a list!
 fit   <- fit_annular(psfl, norm = TRUE, nstart = 30)
 
-par(mfcol = c(1, 2))
+par(mar = c(5, 5, 3, 2), mfcol = c(2, 2))
+
 # Check visually that the optimization found a global minimum if
 # the sorted statistics (Mean Absolute Relative Error) reaches a stable
 # minima:
 plot(fit$mare_seq, xlab = "Iteration", ylab = "MARE", type = "o")
-# Compare data and model:
+
+# Compare data and model for the cumulative PSF:
 x     <- asim[["con"]]$bin_brks
 est   <- predict_annular(x, fit, type = "cumpsf")
 plot(x, cum_psf(asim[["con"]]), xlab = "Radius (km)", ylab = "CDF", 
   xaxs = "i", yaxs = "i")
 lines(x, est,  lwd = 2, col = "red")
 legend("bottomright",  "Model fit", lty = 1, col = "red", bty = "n")
+
+# Predict the density PSF (1/km2):
+x     <- asim[["con"]]$bin_brks
+est   <- predict_annular(x, fit, type = "dpsf")
+plot(x, est, xlab = "Radius (km)", ylab = expression(density~PSF~(km^-2)), 
+  xlim = c(0, 5), ylim = c(5e-4, 1e2), xaxs = "i", yaxs = "i", log = "y", 
+  type = "l", col = "red", lwd = 2)
+legend("topright",  "Calculated from model", lty = 1, col = "red", bty = "n")
 ```
+
+
 
 <table>
     <tr>
