@@ -16,14 +16,33 @@ where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g(r_i)" 
 
 And its derivative is:
 
-<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{dF(r_{i})}{dr}&space;=&space;2\pi&space;f(r)r&space;\therefore&space;f(r)&space;=&space;\frac{dF(r_{i})}{2\pi&space;rdr}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{dF(r_{i})}{dr}&space;=&space;2\pi&space;f(r)r&space;\therefore&space;f(r)&space;=&space;\frac{dF(r_{i})}{2\pi&space;rdr}" title="\frac{dF(r_{i})}{dr} = 2\pi f(r)r \therefore f(r) = \frac{dF(r_{i})}{2\pi rdr}" /></a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=\frac{dF(r)}{dr}&space;=&space;2\pi&space;f(r)r&space;\\&space;\therefore&space;\,&space;f(r)&space;=&space;\frac{dF(r)}{2\pi&space;rdr}." target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{dF(r)}{dr}&space;=&space;2\pi&space;f(r)r&space;\\&space;\therefore&space;\,&space;f(r)&space;=&space;\frac{dF(r)}{2\pi&space;rdr}." title="\frac{dF(r)}{dr} = 2\pi f(r)r \\ \therefore \, f(r) = \frac{dF(r)}{2\pi rdr}." /></a>
 
-Those relations are presented in graphical format below.
+To estimate the (numerical) derivative from the points where the CDF is calculated it is necessary to fit an interpolating function. Those relations are presented in graphical format below.
 
 ADD HERE - DISCRETE PSF AS A BAR PLOT, THAN A CUMULATIVE DISTRIBUTION AT R POINTS ALIGNED WITH RIGHT LIMIT OF BARS.
 
+The 
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=F(r)&space;=&space;c_1^{'}&space;-&space;(c_2^{'}&space;e^{c_3^{'}&space;r}&space;&plus;&space;c_4^{'}&space;e^{c_5^{'}&space;r}&space;&plus;&space;c_6^{'}&space;e^{c_7^{'}&space;r})," target="_blank"><img src="https://latex.codecogs.com/gif.latex?F(r)&space;=&space;c_1^{'}&space;-&space;(c_2^{'}&space;e^{c_3^{'}&space;r}&space;&plus;&space;c_4^{'}&space;e^{c_5^{'}&space;r}&space;&plus;&space;c_6^{'}&space;e^{c_7^{'}&space;r})," title="F(r) = c_1^{'} - (c_2^{'} e^{c_3^{'} r} + c_4^{'} e^{c_5^{'} r} + c_6^{'} e^{c_7^{'} r})," /></a>
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_1^{'}&space;=&space;c_1&space;=&space;2\pi\int_0^{\infty}f(r)rdr," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_1^{'}&space;=&space;c_1&space;=&space;2\pi\int_0^{\infty}f(r)rdr," title="c_1^{'} = c_1 = 2\pi\int_0^{\infty}f(r)rdr," /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2^{'}&space;=&space;c_2&space;/&space;P," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2^{'}&space;=&space;c_2&space;/&space;P," title="c_2^{'} = c_2 / P," /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_3^{'}&space;=&space;c_3&space;/&space;P," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_3^{'}&space;=&space;c_3&space;/&space;P," title="c_3^{'} = c_3 / P," /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_4^{'}&space;=&space;(c_1^{'}-c_2^{'})&space;c_4," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_4^{'}&space;=&space;(c_1^{'}-c_2^{'})&space;c_4," title="c_4^{'} = (c_1^{'}-c_2^{'}) c_4," /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_5^{'}&space;=&space;c_5," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_5^{'}&space;=&space;c_5," title="c_5^{'} = c_5," /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_6^{'}&space;=&space;(c_1^{'}&space;-&space;c_2^{'})&space;*&space;(1&space;-&space;c_4)," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_6^{'}&space;=&space;(c_1^{'}&space;-&space;c_2^{'})&space;*&space;(1&space;-&space;c_4)," title="c_6^{'} = (c_1^{'} - c_2^{'}) * (1 - c_4)," /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_7^{'}&space;=&space;c_6," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_7^{'}&space;=&space;c_6," title="c_7^{'} = c_6," /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;P&space;=&space;\text{pressure}&space;/&space;1013.25," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;P&space;=&space;\text{pressure}&space;/&space;1013.25," title="P = \text{pressure} / 1013.25," /></a>
+
+where pressure is the atmospheric pressure at the surface (mbar), <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2" title="c_2" /></a> to <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_6" title="c_6" /></a> are fitted parameters and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_1" title="c_1" /></a> is the total fraction of diffusely transmitted photons (will equal 1 with APSF is normalized). Note that <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" title="c_2^{'} + c_4^{'} + c_6^{'} = c_1" /></a>.
 
 The reason those APSFs are different at different spatial is because the PSF is an integrated value 
 
