@@ -10,6 +10,7 @@ Annular geometries represent a problem that can be simplified to a single dimens
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g_i&space;=&space;2\pi&space;\int_{r-\Delta&space;r}^{r}&space;f(r)rdr&space;=&space;2\pi&space;\overline{f(r)r}\Delta&space;r," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;g_i&space;=&space;2\pi&space;\int_{r-\Delta&space;r}^{r}&space;f(r)rdr&space;=&space;2\pi&space;\overline{f(r)r}\Delta&space;r," title="g_i = 2\pi \int_{r-\Delta r}^{r} f(r)rdr = 2\pi \overline{f(r)r}\Delta r," /></a>
 
+where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g_i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;g_i" title="g_i" /></a> is the discrete APSFs, <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;f(r)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;f(r)" title="f(r)" /></a> is the density PSF and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\overline{f(r)r}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\overline{f(r)r}" title="\overline{f(r)r}" /></a> is the average product of the density PSF and the radius within the annulus <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;i" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;i" title="i" /></a>.
 
 The reason those APSFs are different at different spatial is because the PSF is an integrated value 
 
