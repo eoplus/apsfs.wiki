@@ -62,8 +62,12 @@ With the function `predict_grid`, it is possible to reconstruct a discrete PSF g
 
 ### Fitting sectorial geometry simulations
 
-One generalization in two dimensions is to keep the polar coordinates but divide the annuli in sectors. Recall from the accumulator geometries section that the APSF depends on radius and azimuth and can be described as:
+One generalization in two dimensions is to keep the polar coordinates but divide the annuli in sectors. Recall from the accumulator geometries section that for this condition the APSF depends on radius and azimuth and can be described as:
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=g(i,j)&space;=&space;\int_{\theta_{j}-\Delta&space;\theta}^{\theta_{j}}&space;\int_{r_{i}-\Delta&space;r}^{r_{i}}&space;f(r,\theta)rdrd\theta&space;=&space;\overline{f(r,&space;\theta)r}\Delta&space;r&space;\Delta&space;\theta," target="_blank"><img src="https://latex.codecogs.com/gif.latex?g(i,j)&space;=&space;\int_{\theta_{j}-\Delta&space;\theta}^{\theta_{j}}&space;\int_{r_{i}-\Delta&space;r}^{r_{i}}&space;f(r,\theta)rdrd\theta&space;=&space;\overline{f(r,&space;\theta)r}\Delta&space;r&space;\Delta&space;\theta," title="g(i,j) = \int_{\theta_{j}-\Delta \theta}^{\theta_{j}} \int_{r_{i}-\Delta r}^{r_{i}} f(r,\theta)rdrd\theta = \overline{f(r, \theta)r}\Delta r \Delta \theta," /></a>
+
+where <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;g(i,j)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;g(i,j)" title="g(i,j)" /></a> is the discrete APSF ate the polar grid cell <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;\{i,j\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;\{i,j\}" title="\{i,j\}" /></a>, <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;f(r,\theta)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;f(r,\theta)" title="f(r,\theta)" /></a> is the density PSF and 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;f(r,\theta)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;f(r,\theta)" title="f(r,\theta)" /></a> the average product of the density PSF and the radius within the annulus sector.
 
 ### Concluding remarks
 
