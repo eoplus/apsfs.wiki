@@ -59,3 +59,12 @@ The unidimensional predictions are presented below:
 </table>
 
 With the function `predict_grid`, it is possible to reconstruct a discrete PSF grid at any sensor resolution from the annular simulations. In this case, the radial distances are calculated to the grid cell corners and the discrete PSF calculated with bidimensional quadrature. The example below show a reconstruction of a grid PSF at 30 m resolution based on the `fit_annular` model. 
+
+### Fitting sectorial geometry simulations
+
+One generalization in two dimensions is to keep the polar coordinates but divide the annuli in sectors. Recall from the accumulator geometries section that the APSF depends on radius and azimuth and can be described as:
+
+
+### Concluding remarks
+
+The utility of the model fits are many fold. Model parameters have low storage space and memory requirements, are generic in nature to include any new sensor, allow extrapolation in extent (with care!) and remove the noise fluctuations from insufficient statistical sampling in regions far from the origin, were probabilities are extremely low.
