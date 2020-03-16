@@ -42,7 +42,9 @@ The model chosen to fit the annular CDF with respect to radius is a modification
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;P&space;=&space;\text{pressure}&space;/&space;1013.25," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;P&space;=&space;\text{pressure}&space;/&space;1013.25," title="P = \text{pressure} / 1013.25," /></a>
 
-where pressure is the atmospheric pressure at the surface (mbar), <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2" title="c_2" /></a> to <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_6" title="c_6" /></a> are fitted parameters and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_1" title="c_1" /></a> is the total fraction of diffusely transmitted photons (will equal 1 if APSF is normalized). Note that <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" title="c_2^{'} + c_4^{'} + c_6^{'} = c_1" /></a>. This model can be fitted with the function `fit_annular`.
+where pressure is the atmospheric pressure at the surface (mbar), <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2" title="c_2" /></a> to <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_6" title="c_6" /></a> are fitted parameters and <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_1" title="c_1" /></a> is the total fraction of diffusely transmitted photons (will equal 1 if APSF is normalized). Note that <a href="https://www.codecogs.com/eqnedit.php?latex=\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\inline&space;c_2^{'}&space;&plus;&space;c_4^{'}&space;&plus;&space;c_6^{'}&space;=&space;c_1" title="c_2^{'} + c_4^{'} + c_6^{'} = c_1" /></a>. This model can be fitted with the function `fit_annular` and solved at requested radial positions with the function `predict_annular`.
+
+The predictions can be of three types: (1) `"cpsf"` solves for the cumulative of the PSF; (2) `"dpsf"` solves for the numeric derivative of the cumulative distribution to retrieve the density PSF; and (3) `"psf"` uses the density PSF and the quadrature rule to calculate the integral density PSF over the annulus area (discrete PSF).
 
 ```r
 data(asim)
@@ -69,7 +71,7 @@ legend("bottomright",  "Model fit", lty = 1, col = "red", bty = "n")
         <td><img src="images/convergence_annular_2.png" width="325"></td>
     </tr>
     <tr>
-        <td><img src="images/convergence_annular_3.png" width="325"></td>
         <td><img src="images/convergence_annular_4.png" width="325"></td>
+        <td><img src="images/convergence_annular_3.png" width="325"></td>
     </tr>
 </table>
