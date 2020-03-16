@@ -75,6 +75,16 @@ plot(x, est, xlab = "Radius (km)", ylab = expression(density~PSF~(km^-2)),
   xlim = c(0, 5), ylim = c(5e-4, 1e2), xaxs = "i", yaxs = "i", log = "y", 
   type = "l", col = "red", lwd = 2)
 legend("topright",  "Calculated from model", lty = 1, col = "red", bty = "n")
+
+# Predict discrete PSF and compare to data:
+x1    <- asim[["con"]]$bin_brks
+x2    <- asim[["con"]]$bin_mid
+y     <- (asim[["con"]]$bin_phtw / sum(asim[["con"]]$bin_phtw))
+est   <- predict_annular(x1, fit, type = "psf")
+plot(x2[-1], y[-1], xlab = "Radius (km)", ylab = "APSF (unitless)", 
+  xlim = c(0, 5), ylim = c(5e-5, 1e-2), xaxs = "i", yaxs = "i", log = "y")
+lines(x2[-1], est[-1],  lwd = 2, col = "red")
+legend("topright",  "Calculated from model", lty = 1, col = "red", bty = "n")
 ```
 
 
