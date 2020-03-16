@@ -47,48 +47,6 @@ where pressure is the atmospheric pressure at the surface (mbar), <a href="https
 The predictions can be of three types: (1) `"cpsf"` solves for the cumulative of the PSF; (2) `"dpsf"` solves for the numeric derivative of the cumulative distribution to retrieve the density PSF; and (3) `"psf"` uses the density PSF and the quadrature rule to calculate the integral density PSF over the annulus (or grid cell) area (discrete PSF).
 
 The unidimensional predictions are presented below:
-
-```r
-data(asim)
-psfl  <- asim["con"] # Note that input to fit_annular must be a list!
-fit   <- fit_annular(psfl, norm = TRUE, nstart = 30)
-
-par(mar = c(5, 5, 3, 2), mfcol = c(2, 2))
-
-# Check visually that the optimization found a global minimum if
-# the sorted statistics (Mean Absolute Relative Error) reaches a stable
-# minima:
-plot(fit$mare_seq, xlab = "Iteration", ylab = "MARE", type = "o")
-
-# Compare data and model for the cumulative PSF:
-x     <- asim[["con"]]$bin_brks
-est   <- predict_annular(x, fit, type = "cumpsf")
-plot(x, cum_psf(asim[["con"]]), xlab = "Radius (km)", ylab = "CDF", 
-  xaxs = "i", yaxs = "i")
-lines(x, est,  lwd = 2, col = "red")
-legend("bottomright",  "Model fit", lty = 1, col = "red", bty = "n")
-
-# Predict the density PSF (1/km2):
-x     <- asim[["con"]]$bin_brks
-est   <- predict_annular(x, fit, type = "dpsf")
-plot(x, est, xlab = "Radius (km)", ylab = expression(density~PSF~(km^-2)), 
-  xlim = c(0, 5), ylim = c(5e-4, 1e2), xaxs = "i", yaxs = "i", log = "y", 
-  type = "l", col = "red", lwd = 2)
-legend("topright",  "Calculated from model", lty = 1, col = "red", bty = "n")
-
-# Predict discrete PSF and compare to data:
-x1    <- asim[["con"]]$bin_brks
-x2    <- asim[["con"]]$bin_mid
-y     <- (asim[["con"]]$bin_phtw / sum(asim[["con"]]$bin_phtw))
-est   <- predict_annular(x1, fit, type = "psf")
-plot(x2[-1], y[-1], xlab = "Radius (km)", ylab = "APSF (unitless)", 
-  xlim = c(0, 5), ylim = c(5e-5, 1e-2), xaxs = "i", yaxs = "i", log = "y")
-lines(x2[-1], est[-1],  lwd = 2, col = "red")
-legend("topright",  "Calculated from model", lty = 1, col = "red", bty = "n")
-```
-
-
-
 <table>
     <tr>
         <td><img src="images/convergence_annular.png" width="325"></td>
