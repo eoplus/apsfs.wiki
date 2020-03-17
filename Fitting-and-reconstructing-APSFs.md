@@ -111,3 +111,12 @@ ADD HERE:  GRID ESTIMATION AND COMPARISON OF GRID ESTIMATION
 ### Concluding remarks
 
 The utility of the model fits are many fold. Model parameters have low storage space and memory requirements, are generic in nature to include any new sensor, allow extrapolation in extent (with care!) and remove the noise fluctuations from insufficient statistical sampling in regions far from the origin, were probabilities are extremely low.
+
+If the sensor view angle range within the swath is lower than 20°, grids reconstructed from annular fits should provide the best representation of the APSF. At higher view angles, sectorial fits with two predictors (radius and azimuth) are the next best representation. Although it is possible to include view angle as a third predictor for the sectorial fit, uncertainties will be higher.
+
+<table>
+    <tr>
+        <td><b>Previous:</b>  <a href="https://github.com/AlexCast/apsfs/wiki/Sensor-configuration">Sensor configuration</a></td>
+        <td><b>Next :</b> <a href="https://github.com/AlexCast/apsfs/wiki/Code-validation">Code validation</a></td>
+    </tr>
+</table>
