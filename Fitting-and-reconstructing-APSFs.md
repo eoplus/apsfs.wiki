@@ -1,6 +1,6 @@
 The APSFs calculated in grid geometry are ready to be applied for sensors that match the spatial resolution of the simulations. This means that every sensor or band at a different resolution would require its own grid simulation. This is despite the fact that the underlying density PSF is the same for a given set of conditions differing only on the spatial resolution of the simulation grid. 
 
-The APSFs differ between different spatial resolutions because the APSFs for real sensors (finite resolution) are discrete functions: they are the integrals of the density PSF over the grid cell areas. If it is possible to retrieve the underlying density PSF, the APSF can be reconstructed at any spatial resolution. 
+The APSFs differ between different spatial resolutions because the APSFs for real sensors (finite resolution) are discrete functions: they are the integrals of the density PSF over the grid cell areas. If it is possible to retrieve the underlying density PSF, the APSF can be reconstructed at any spatial resolution. This would make it possible to use annular and sectorial simulations to reconstruct grids on the fly for any sensor and possibly view angle.
 
 This chapter describe the methods necessary to retrieve the density APSF and to perform the reconstruction. 
 
@@ -59,6 +59,8 @@ The unidimensional predictions are presented below:
 </table>
 
 With the function `predict_grid`, it is possible to reconstruct a discrete PSF grid at any sensor resolution from the annular simulations. In this case, the radial distances are calculated to the grid cell corners and the discrete PSF calculated with bidimensional quadrature. The example below show a reconstruction of a grid PSF at 30 m resolution based on the `fit_annular` model. 
+
+ADD HERE: A prediction in grid and the difference to the native monte carlo grid.
 
 ### Fitting sectorial geometry simulations
 
