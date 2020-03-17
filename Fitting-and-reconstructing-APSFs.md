@@ -106,7 +106,13 @@ The sectorial predictions at a view angle of 60° are presented below:
 
 As for the annular fit, it is also possible to use the sectorial fit to predict a regular grid. And example is presented below for a view angle of 60°. The Mean Absolute Relative Error (MARE) to a native grid simulation under the same conditions is 0.07.
 
-ADD HERE:  GRID ESTIMATION AND COMPARISON OF GRID ESTIMATION
+<table>
+    <tr>
+        <td><img src="images/demo_sectorial_grid.png" width="325"></td>
+        <td><img src="images/demo_diff_sectorial_grid.png" width="325"></td>
+    </tr>
+</table>
+
 
 ### Concluding remarks
 
