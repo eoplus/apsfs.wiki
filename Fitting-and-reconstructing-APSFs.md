@@ -92,7 +92,7 @@ Since the main objective of the sectorial simulations is to include asymmetry fr
 
 where <a href="https://www.codecogs.com/eqnedit.php?latex=u_{k}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?u_{k}" title="u_{k}" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=v_{k}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v_{k}" title="v_{k}" /></a> are the structural parameters of the SVD, <a href="https://www.codecogs.com/eqnedit.php?latex=\sigma_{k}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\sigma_{k}" title="\sigma_{k}" /></a> its singular value, and <a href="https://www.codecogs.com/eqnedit.php?latex=c_{u,k,p}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{u,k,p}" title="c_{u,k,p}" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=c_{v,k,p}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{v,k,p}" title="c_{v,k,p}" /></a> the fitted polynomial coefficients of order <a href="https://www.codecogs.com/eqnedit.php?latex=m" target="_blank"><img src="https://latex.codecogs.com/gif.latex?m" title="m" /></a> to each component <a href="https://www.codecogs.com/eqnedit.php?latex=k" target="_blank"><img src="https://latex.codecogs.com/gif.latex?k" title="k" /></a> of the structural parameters. This model can be fitted with the function `fit_sectorial` and solved at requested radial and azimuthal positions with the function `predict_sectorial`.
 
-The sectorial predictions at 60° are presented below:
+The sectorial predictions at a view angle of 60° are presented below:
 <table>
     <tr>
         <td><img src="images/demo_sectorial_cpsf.png" width="325"></td>
@@ -104,7 +104,9 @@ The sectorial predictions at 60° are presented below:
     </tr>
 </table>
 
+As for the annular fit, it is also possible to use the sectorial fit to predict a regular grid. And example is presented below for a view angle of 60°.
 
+ADD HERE:  GRID ESTIMATION AND COMPARISON OF GRID ESTIMATION
 
 ### Concluding remarks
 
