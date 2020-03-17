@@ -104,7 +104,7 @@ The sectorial predictions at a view angle of 60° are presented below:
     </tr>
 </table>
 
-As for the annular fit, it is also possible to use the sectorial fit to predict a regular grid. And example is presented below for a view angle of 60°. The Mean Absolute Relative Error (MARE) to a native grid simulation under the same conditions is 0.07.
+As for the annular fit, it is also possible to use the sectorial fit to predict a regular grid. An example is presented below for a view angle of 60°. The Mean Absolute Relative Error (MARE) to a native grid simulation under the same conditions is 0.07.
 
 <table>
     <tr>
@@ -124,7 +124,7 @@ By default the viewing azimuth is set to 90° (from north), but can be changed w
 
 ### Rotating grid simulations
 
-Although at this version no method is provided to fit grid simulations, their direct application is facilitated by rotating the azimuth for the correct viewing azimuth. By default simulations are performed at 90° (from north). The function `rotate_grid` can be used for rotation by specifying the viewing azimuth (`vaz`). Note that there is no extrapolation beyond the PSF convex hull and pixels beyond that limit will receive a value of zero (this is of no consequence to application, but prevents `NA` values that are incompatible with some adjacency correction methods). Below are rotations of grid simulations at 60° for viewing azimuths of 45° and 160°.
+Although at this version no method is provided to fit grid simulations, their direct application is facilitated by rotating the azimuth to the correct viewing azimuth. By default simulations are performed at 90° (from north). The function `rotate_grid` can be used for rotation by specifying the viewing azimuth (`vaz`). Note that there is no extrapolation beyond the PSF convex hull and pixels beyond that limit will receive a value of zero (this is of no consequence to application, but prevents `NA` values that are incompatible with some adjacency correction methods). Below are rotations of grid simulations at 60° for viewing azimuths of 45° and 160°.
 
 <table>
     <tr>
