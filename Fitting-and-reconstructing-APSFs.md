@@ -122,6 +122,17 @@ By default the viewing azimuth is set to 90° (from north), but can be changed w
     </tr>
 </table> 
 
+### Rotating grid simulations
+
+Although at this version no method is provided to fit grid simulations, their direct application is facilitated by rotating the azimuth for the correct viewing azimuth. By default simulations are performed at 90° (from north). The function `rotate_grid` can be used for rotation by specifying the viewing azimuth (`vaz`). Note that there is no extrapolation beyond the PSF convex hull and pixels beyond that limit will receive a value of zero (this is of no consequence to application, but prevents `NA` values that are incompatible with some adjacency correction methods). Below are rotations of grid simulations at 60° for viewing azimuths of 45° and 160°.
+
+<table>
+    <tr>
+        <td><img src="images/demo_grid_rot45.png" width="325"></td>
+        <td><img src="images/demo_grid_rot160.png" width="325"></td>
+    </tr>
+</table> 
+
 ### Concluding remarks
 
 The utility of the model fits are many fold. Model parameters have low storage space and memory requirements, are generic in nature to include any new sensor, allow extrapolation in extent (with care!) and remove the noise fluctuations from insufficient statistical sampling in regions far from the origin, were probabilities are extremely low.
