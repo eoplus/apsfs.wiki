@@ -60,7 +60,12 @@ The unidimensional predictions are presented below:
 
 With the function `predict_grid`, it is possible to reconstruct a discrete PSF grid at any sensor resolution from the annular simulations. In this case, the radial distances are calculated to the grid cell corners and the discrete PSF calculated with bidimensional quadrature. The example below show a reconstruction of a grid PSF at 30 m resolution based on the `fit_annular` model. The Mean Absolute Relative Error (MARE) to a native grid simulation under the same conditions is 0.09.
 
-ADD HERE: A prediction in grid and the difference to the native monte carlo grid.
+<table>
+    <tr>
+        <td><img src="images/demo_annular_grid.png" width="325"></td>
+        <td><img src="images/demo_diff_annular_grid.png" width="325"></td>
+    </tr>
+</table>
 
 ### Fitting sectorial geometry simulations
 
@@ -86,6 +91,20 @@ Since the main objective of the sectorial simulations is to include asymmetry fr
 <a href="https://www.codecogs.com/eqnedit.php?latex=v_{k,j}&space;=&space;\sum_{p&space;=&space;0}^{m}&space;c_{v,k,p}\theta^{p}," target="_blank"><img src="https://latex.codecogs.com/gif.latex?v_{k,j}&space;=&space;\sum_{p&space;=&space;0}^{m}&space;c_{v,k,p}\theta^{p}," title="v_{k,j} = \sum_{p = 0}^{m} c_{v,k,p}\theta^{p}," /></a>
 
 where <a href="https://www.codecogs.com/eqnedit.php?latex=u_{k}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?u_{k}" title="u_{k}" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=v_{k}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?v_{k}" title="v_{k}" /></a> are the structural parameters of the SVD, <a href="https://www.codecogs.com/eqnedit.php?latex=\sigma_{k}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\sigma_{k}" title="\sigma_{k}" /></a> its singular value, and <a href="https://www.codecogs.com/eqnedit.php?latex=c_{u,k,p}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{u,k,p}" title="c_{u,k,p}" /></a> and <a href="https://www.codecogs.com/eqnedit.php?latex=c_{v,k,p}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?c_{v,k,p}" title="c_{v,k,p}" /></a> the fitted polynomial coefficients of order <a href="https://www.codecogs.com/eqnedit.php?latex=m" target="_blank"><img src="https://latex.codecogs.com/gif.latex?m" title="m" /></a> to each component <a href="https://www.codecogs.com/eqnedit.php?latex=k" target="_blank"><img src="https://latex.codecogs.com/gif.latex?k" title="k" /></a> of the structural parameters. This model can be fitted with the function `fit_sectorial` and solved at requested radial and azimuthal positions with the function `predict_sectorial`.
+
+The sectorial predictions are presented below:
+<table>
+    <tr>
+        <td><img src="images/demo_sectorial_cpsf.png" width="325"></td>
+        <td><img src="images/demo_sectorial_cpsf_diff.png" width="325"></td>
+    </tr>
+    <tr>
+        <td><img src="images/demo_sectorial_psf.png" width="325"></td>
+        <td><img src="images/demo_sectorial_psf_diff.png" width="325"></td>
+    </tr>
+</table>
+
+
 
 ### Concluding remarks
 
