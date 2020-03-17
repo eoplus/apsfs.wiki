@@ -117,8 +117,8 @@ By default the viewing azimuth is set to 90° (from north), but can be changed w
 
 <table>
     <tr>
-        <td><img src="images/demo_sectorial_grid.png" width="325"></td>
-        <td><img src="images/demo_diff_sectorial_grid.png" width="325"></td>
+        <td><img src="images/demo_sectorial_grid_rot45.png" width="325"></td>
+        <td><img src="images/demo_sectorial_grid_rot160.png" width="325"></td>
     </tr>
 </table> 
 
