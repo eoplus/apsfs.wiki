@@ -2,7 +2,7 @@ The development and validation of this code owns to previous studies for laying 
 
 ### Validation 01
 
-This validation attempts to reproduce the results presented by Dieder Tanré, Maurice Herman and Pierre-Yves Deschamps in their study [Influence of the background contribution upon space measurements of ground reflectance](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-20-20-3676) (1981). The the same base data for aerosol size distribution and vertical profile were used for input to Mie calculations and as model atmospheres for Monte Carlo calculations. The phase function and vertical profile are reproduced below (equivalent to Fig. 1 and 2 in the original study). 
+This validation attempts to reproduce the results presented by Dieder Tanré, Maurice Herman and Pierre-Yves Deschamps in their study [Influence of the background contribution upon space measurements of ground reflectance](https://www.osapublishing.org/ao/abstract.cfm?uri=ao-20-20-3676) (1981). The the same base data for aerosol size distribution and vertical profile were used for input to [Mie calculations](https://en.wikipedia.org/wiki/Mie_scattering) and as model atmospheres for Monte Carlo calculations. The phase function and vertical profile are reproduced below (equivalent to Fig. 1 and 2 in the original study). 
 
 <table>
     <tr>
