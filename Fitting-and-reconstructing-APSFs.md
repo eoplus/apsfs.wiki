@@ -6,7 +6,7 @@ This chapter describe the methods necessary to retrieve the density APSF and to 
 
 ### Fitting annular geometry simulations
 
-Annular geometries represent a problem that can be simplified to a single dimension. An example is the symmetrical condition represented by a nadir viewing sensor over a flat Lambertian surface. Recall from the accumulator geometries section that for this condition the APSF depends only on radius and can be described as:
+Annular geometries represent a problem that can be simplified to a single dimension. An example is the symmetrical condition represented by a nadir viewing sensor over a flat Lambertian surface. Recall from the [accumulator geometries](https://github.com/AlexCast/apsfs/wiki/Accumulator-geometries) section that for this condition the APSF depends only on radius and can be described as:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=g(r_i)&space;=&space;2\pi&space;\int_{r_{i}-\Delta&space;r}^{r_{i}}&space;f(r)rdr&space;=&space;2\pi&space;\overline{f(r)r}\Delta&space;r," target="_blank"><img src="https://latex.codecogs.com/gif.latex?g(r_i)&space;=&space;2\pi&space;\int_{r_{i}-\Delta&space;r}^{r_{i}}&space;f(r)rdr&space;=&space;2\pi&space;\overline{f(r)r}\Delta&space;r," title="g(r_i) = 2\pi \int_{r_{i}-\Delta r}^{r_{i}} f(r)rdr = 2\pi \overline{f(r)r}\Delta r," /></a>
 
@@ -58,13 +58,13 @@ The unidimensional predictions are presented below:
     </tr>
 </table>
 
-With the function `predict_grid`, it is possible to reconstruct a discrete PSF grid at any sensor resolution from the annular simulations. In this case, the radial distances are calculated to the grid cell corners and the discrete PSF calculated with bidimensional quadrature. The example below show a reconstruction of a grid PSF at 30 m resolution based on the `fit_annular` model. 
+With the function `predict_grid`, it is possible to reconstruct a discrete PSF grid at any sensor resolution from the annular simulations. In this case, the radial distances are calculated to the grid cell corners and the discrete PSF calculated with bidimensional quadrature. The example below show a reconstruction of a grid PSF at 30 m resolution based on the `fit_annular` model. The Mean Absolute Relative Error (MARE) to a native grid simulation under the same conditions is 0.09.
 
 ADD HERE: A prediction in grid and the difference to the native monte carlo grid.
 
 ### Fitting sectorial geometry simulations
 
-One generalization in two dimensions is to keep the polar coordinates but divide the annuli in sectors. Recall from the accumulator geometries section that for this condition the APSF depends on radius and azimuth and can be described as:
+One generalization in two dimensions is to keep the polar coordinates but divide the annuli in sectors (polar grid). Recall from the [accumulator geometries](https://github.com/AlexCast/apsfs/wiki/Accumulator-geometries) section that for this condition the APSF depends on radius and azimuth and can be described as:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=g(i,j)&space;=&space;\int_{\theta_{j}-\Delta&space;\theta}^{\theta_{j}}&space;\int_{r_{i}-\Delta&space;r}^{r_{i}}&space;f(r,\theta)rdrd\theta&space;=&space;\overline{f(r,&space;\theta)r}\Delta&space;r&space;\Delta&space;\theta," target="_blank"><img src="https://latex.codecogs.com/gif.latex?g(i,j)&space;=&space;\int_{\theta_{j}-\Delta&space;\theta}^{\theta_{j}}&space;\int_{r_{i}-\Delta&space;r}^{r_{i}}&space;f(r,\theta)rdrd\theta&space;=&space;\overline{f(r,&space;\theta)r}\Delta&space;r&space;\Delta&space;\theta," title="g(i,j) = \int_{\theta_{j}-\Delta \theta}^{\theta_{j}} \int_{r_{i}-\Delta r}^{r_{i}} f(r,\theta)rdrd\theta = \overline{f(r, \theta)r}\Delta r \Delta \theta," /></a>
 
@@ -77,7 +77,7 @@ And its [mixed partial derivative](https://en.wikipedia.org/wiki/Hessian_matrix)
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\partial&space;}{\partial&space;r}\left(\frac{\partial&space;F(r,\theta)}{\partial&space;\theta}\right)&space;=&space;\frac{\partial^{2}&space;F(r,\theta)}{\partial&space;r&space;\partial&space;\theta}&space;=&space;f(r,\theta)r&space;\\&space;\therefore&space;\,&space;f(r,\theta)&space;=&space;\frac{\partial^{2}&space;F(r,\theta)}{r&space;\partial&space;r&space;\partial&space;\theta}." target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\partial&space;}{\partial&space;r}\left(\frac{\partial&space;F(r,\theta)}{\partial&space;\theta}\right)&space;=&space;\frac{\partial^{2}&space;F(r,\theta)}{\partial&space;r&space;\partial&space;\theta}&space;=&space;f(r,\theta)r&space;\\&space;\therefore&space;\,&space;f(r,\theta)&space;=&space;\frac{\partial^{2}&space;F(r,\theta)}{r&space;\partial&space;r&space;\partial&space;\theta}." title="\frac{\partial }{\partial r}\left(\frac{\partial F(r,\theta)}{\partial \theta}\right) = \frac{\partial^{2} F(r,\theta)}{\partial r \partial \theta} = f(r,\theta)r \\ \therefore \, f(r,\theta) = \frac{\partial^{2} F(r,\theta)}{r \partial r \partial \theta}." /></a>
 
-Since the main objective of the sectorial simulations is to include asymmetry from varying view angle a more complex model was used for interpolation of the bidimensional cumulative PSF, allowing for a third predictor (e.g., view angle). This model first uses [singular value decomposition](https://en.wikipedia.org/wiki/Hessian_matrix) (SVD) of the PSF polar grid than fit each component of the u and v structural parameters with polynomial expansions. In its simplest format (without a third predictor) and in vector notation, it can be described as:
+Since the main objective of the sectorial simulations is to include asymmetry from varying view angle, a more complex model was used for interpolation of the bidimensional cumulative PSF, allowing for a third predictor (e.g., view angle). This model first uses [singular value decomposition](https://en.wikipedia.org/wiki/Hessian_matrix) (SVD) of the PSF polar grid, than fit each component of the u and v structural parameters with polynomial expansions. In its simplest format (without a third predictor) and in vector notation, it can be described as:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=F(r_{i},\theta_{j})&space;=&space;\sum_{k&space;=&space;1}^{n}&space;\sigma_{k}&space;u_{k,i}&space;v_{k,j}," target="_blank"><img src="https://latex.codecogs.com/gif.latex?F(r_{i},\theta_{j})&space;=&space;\sum_{k&space;=&space;1}^{n}&space;\sigma_{k}&space;u_{k,i}&space;v_{k,j}," title="F(r_{i},\theta_{j}) = \sum_{k = 1}^{n} \sigma_{k} u_{k,i} v_{k,j}," /></a>
 
