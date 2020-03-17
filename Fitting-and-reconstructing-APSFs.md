@@ -113,6 +113,14 @@ As for the annular fit, it is also possible to use the sectorial fit to predict 
     </tr>
 </table>
 
+By default the viewing azimuth is set to 90° (from north), but can be changed with parameter `vaz`. Below are reconstructions for a viewing azimuths of 45° and 160°.
+
+<table>
+    <tr>
+        <td><img src="images/demo_sectorial_grid.png" width="325"></td>
+        <td><img src="images/demo_diff_sectorial_grid.png" width="325"></td>
+    </tr>
+</table> 
 
 ### Concluding remarks
 
