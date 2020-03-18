@@ -1,3 +1,5 @@
+Under construction...
+
 The adjacency effect arises from scattering in the atmosphere and therefore to simulate the Atmospheric Point Spread Function (APSF) it is necessary to resolve those scattering events. 
 
 The scattering of energy in different directions is described by the scattering phase function. More specifically, the scattering phase function describes the fraction of the incident (non-absorbed) energy that is scattered per solid angle in a given direction, for all directions in the unit sphere. It is intuitive that this function is a probability distribution, and by definition it integrates to unity. Each scatter in the atmosphere, with the exception of gases, treated collectively under Rayleigh scattering, has its own scattering phase function. 
